@@ -1,0 +1,300 @@
+nav{
+    background-color: grey;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+nav ul{
+    display: flex;
+    list-style-type: none;
+}
+
+nav ul li{
+margin: 0 20px 0 20px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-family: times Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    transition: 0.5s;
+
+}
+nav ul li a:hover{
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+
+}
+.hero-image {
+    background-image: url("https://cdn.pixabay.com/photo/2018/05/12/19/20/freiberg-3394376_1280.jpg");
+    height: 500px;
+    background-position: center;
+    /* background-repeat: no-repeat; */
+    background-size: cover;
+    /* position: relative;  */
+    margin-top: 20px;
+
+}
+.hero-text {
+    text-align: center;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 50px;
+    font-type: sans-serif;
+    color: white;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px #000000;
+
+}
+
+footer{
+    background-color: grey;
+    position: fixed;
+    text-align: center;
+    padding: 5px;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    margin-top: 10px;
+   
+}
+
+#content{
+    margin: 10px;
+    font-family: 'Times New Roman', sans-serif;
+    font-size: 14px;
+    line-height: 2;
+    text-align: center;
+    background-color: beige;    
+    padding: 10px;
+    border-radius: 20px;
+
+}
+
+/* About page styles starts here*/
+main{
+    background-color: beige;    
+    padding: 20px;
+}
+
+.about-us h1{
+    text-align: center;
+    font-size: 36px;
+    color: black; 
+    font-family: 'Times New Roman', Times, serif;
+    border-bottom: 2px solid grey;
+    background-color: lightgrey;
+
+}
+
+.about-us h2{
+    font-size: 20px;
+    color: black;
+    Border-bottom: 2px solid grey;
+    background-color: lightgrey;
+    text-align: center;
+}
+
+.about-us p{
+    font-size: 16px;
+    color: black;
+    line-height: 1.8;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+.about-us ul,.about-us ol{
+    list-style-type: square;
+    list-style-position: inside;
+    padding-left: 20px;
+    text-align: center;
+    margin: auto;
+    list-style-type: lower-roman;
+    padding-left: 20px;
+
+}
+
+.about-us ul li,.about-us ol li{
+   color: black;
+   line-height: 1.8;
+   font-family: 'Times New Roman', Times, serif; 
+   text-align: left;   color: black;
+    line-height: 1.8;
+    font-family: 'Times New Roman', Times, serif;
+    align-items: center; 
+   text-align: left;
+   list-style-position: inside;
+   align-items: center;
+
+}
+
+/* .about-us ol{
+    list-style-type: lower-roman;
+    padding-left: 20px;
+
+
+} */
+
+/* .about-us ol li{
+    color: black;
+    line-height: 1.8;
+    font-family: 'Times New Roman', Times, serif;
+    align-items: center; 
+   text-align: left;
+   list-style-position: inside;
+   align-items: center;
+} */
+
+/* .about-us h3{
+    font-size: 18px;
+    color: black;
+    margin-top: 20px;
+    list-style-type: square;
+    border-bottom: 2px solid grey;
+    background-color: lightgrey;
+    text-align: center;
+   
+   text-indent: ;
+} */
+
+.about-us h2+p{
+    font-size: 16px;
+    color: black;
+    line-height: 1.8;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    
+}
+
+/* Start of contact page styles */
+.container{
+    display: flex;
+    background-color: beige;    
+    justify-content: center;
+    padding: 20px;
+    gap: 20px;
+    padding-bottom: 390px;
+    margin-top: 5px;
+
+
+}
+body{
+    /* background-color: beige; */
+}
+.form{
+    flex : 1;
+    max-width: 400px;
+}
+.map{
+    flex : 1;
+    /* max-width: 400px;
+    margin-left: 20px;
+ */
+}
+.map iframe{
+    width: 100%;
+    height: 250px;
+    border: 0;
+}
+
+.form-group{
+    margin-bottom: 15px;
+}
+
+input[type="text"],textarea{
+    width: 100%;
+    padding: 5px;
+}
+
+input[type="submit"]{
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    border: none;
+}
+/* table styles */
+
+.table-container{
+    width: 800px;
+    margin: 20px;
+
+}
+
+table{
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+thead th{
+    background: grey;
+    color: aliceblue;
+    text-align: left;
+}
+
+.galler-container{
+    padding: 20px;
+    gap: 50px;
+    background-color: #e0f7f7; 
+    width: 100%;
+    align-items: center;
+
+}
+
+.row{
+    margin: 0;
+    display: flex;
+    padding: 20px;
+    gap:50px;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+.gallery-item{
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    border-bottom: #ffcc00 solid 3px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    gap: 50px;
+    /* flex: 1 1 300px; */
+}
+.gallery-item img{
+    width: 500px;
+    height: 500px;
+    border-radius: 10px;
+    margin-top: 10px;
+
+}
+
+/*style the bootstrap page*/
+
+body{
+    height: 100%;
+    margin: 0;
+}
+.carousel-inner, .carousel-item{
+    height: 665px;
+    margin-top: 5px;
+   
+   
+}
+
+/* .carousel-item img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+
+} */
+
+/*styling the grid.html*/
